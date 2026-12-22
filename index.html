@@ -174,6 +174,15 @@ section{
  .about-box{margin:0!important;padding:1.5rem!important;}
 }
 
+
+  .project-media { margin-bottom:1rem; border:1px solid var(--border); border-radius:6px; overflow:hidden; background:var(--light); }
+  .project-media img { display:block; width:100%; aspect-ratio:16/10; object-fit:cover; object-position:top; cursor:zoom-in; }
+  .project-media.two { display:grid; grid-template-columns:1fr 1fr; gap:2px; }
+  .project-media.two img { aspect-ratio:4/3; }
+  .project-result { font-size:.78rem; line-height:1.65; color:var(--text); background:var(--light); border-left:3px solid var(--accent); border-radius:4px; padding:.6rem .8rem; margin-bottom:1.1rem; }
+  #lb { position:fixed; inset:0; background:rgba(0,0,0,.85); display:none; align-items:center; justify-content:center; z-index:1000; cursor:zoom-out; padding:2vh 2vw; }
+  #lb.open { display:flex; }
+  #lb img { max-width:96vw; max-height:92vh; border-radius:6px; background:#fff; }
 </style>
 </head>
 <body>
@@ -199,12 +208,12 @@ section{
   <div class="hero-content">
     <h1 class="hero-name">Aydan<br><span>Əhmədova</span></h1>
     <p class="hero-sub" data-az="Junior Data Analyst | Power BI, Python, SQL & Excel" data-en="Junior Data Analyst | Power BI, Python, SQL & Excel">Junior Data Analyst | Power BI, Python, SQL & Excel</p>
-    <p class="hero-desc" data-az="Power BI, SQL, Python və Excel vasitəsilə mürəkkəb məlumatları təhlil edirəm, biznes performansını ölçən və məlumat əsaslı qərarverməni dəstəkləyən interaktiv hesabatlar hazırlayıram." data-en="I analyse complex data using Power BI, SQL, Python and Excel — building interactive reports that measure business performance and support data-driven decision making.">
-      Power BI, SQL, Python və Excel vasitəsilə mürəkkəb məlumatları təhlil edirəm, biznes performansını ölçən və məlumat əsaslı qərarverməni dəstəkləyən interaktiv hesabatlar hazırlayıram.
+    <p class="hero-desc" data-az="Power BI, SQL, Python və Excel alətləri ilə mürəkkəb verilənlər dəstlərini analiz edir, biznes performansını qiymətləndirən və strateji qərarların qəbulunu dəstəkləyən interaktiv vizualizasiya modelləri hazırlayıram." data-en="I analyse complex datasets using Power BI, SQL, Python and Excel, building interactive visualization models that assess business performance and support strategic decision making.">
+      Power BI, SQL, Python və Excel alətləri ilə mürəkkəb verilənlər dəstlərini analiz edir, biznes performansını qiymətləndirən və strateji qərarların qəbulunu dəstəkləyən interaktiv vizualizasiya modelləri hazırlayıram.
     </p>
     <div class="hero-btns">
       <a href="#projects" class="btn-primary" data-az="Layihələrə Bax" data-en="View Projects">Layihələrə Bax</a>
-      <a href="AydanƏhmədovacv.pdf" class="btn-secondary" download data-az="CV Yüklə" data-en="CV Download">CV Yüklə</a>
+      <a href="Aydan_Ehmedova_CV.pdf" class="btn-secondary" download data-az="CV Yüklə" data-en="CV Download">CV Yüklə</a>
     </div>
   </div>
   <div class="hero-photo-wrap">
@@ -222,28 +231,25 @@ section{
   <div class="skills-grid reveal">
 
     <div class="skill-card">
-      <div class="skill-icon">🐍</div>
-      <div class="skill-name">Python</div>
+      <div class="skill-icon">🗄️</div>
+      <div class="skill-name">SQL</div>
       <div class="skill-tags">
-        <span class="skill-tag" data-az="Pandas" data-en="Pandas">Pandas</span>
-        <span class="skill-tag" data-az="NumPy" data-en="NumPy">NumPy</span>
-        <span class="skill-tag" data-az="Scikit-learn" data-en="Scikit-learn">Scikit-learn</span>
-        <span class="skill-tag" data-az="Data Cleaning" data-en="Data Cleaning">Data Cleaning</span>
-        <span class="skill-tag" data-az="Feature Engineering" data-en="Feature Engineering">Feature Engineering</span>
-        <span class="skill-tag" data-az="Jupyter Notebook" data-en="Jupyter Notebook">Jupyter Notebook</span>
-        <span class="skill-tag" data-az="GitHub" data-en="GitHub">GitHub</span>
+        <span class="skill-tag" data-az="Data Extraction (SELECT, WHERE)" data-en="Data Extraction (SELECT, WHERE)">Data Extraction (SELECT, WHERE)</span>
+        <span class="skill-tag" data-az="JOINs" data-en="JOINs">JOINs</span>
+        <span class="skill-tag" data-az="GROUP BY & Aggregation" data-en="GROUP BY & Aggregation">GROUP BY & Aggregation</span>
+        <span class="skill-tag" data-az="Subqueries" data-en="Subqueries">Subqueries</span>
       </div>
     </div>
 
     <div class="skill-card">
-      <div class="skill-icon">🗄️</div>
-      <div class="skill-name">SQL</div>
+      <div class="skill-icon">🐍</div>
+      <div class="skill-name">Python</div>
       <div class="skill-tags">
-        <span class="skill-tag" data-az="SELECT" data-en="SELECT">SELECT</span>
-        <span class="skill-tag" data-az="WHERE" data-en="WHERE">WHERE</span>
-        <span class="skill-tag" data-az="JOIN" data-en="JOIN">JOIN</span>
-        <span class="skill-tag" data-az="GROUP BY" data-en="GROUP BY">GROUP BY</span>
-        <span class="skill-tag" data-az="Subqueries" data-en="Subqueries">Subqueries</span>
+        <span class="skill-tag" data-az="Data Wrangling (Pandas, NumPy)" data-en="Data Wrangling (Pandas, NumPy)">Data Wrangling (Pandas, NumPy)</span>
+        <span class="skill-tag" data-az="Exploratory Data Analysis (EDA)" data-en="Exploratory Data Analysis (EDA)">Exploratory Data Analysis (EDA)</span>
+        <span class="skill-tag" data-az="Machine Learning (Scikit-learn)" data-en="Machine Learning (Scikit-learn)">Machine Learning (Scikit-learn)</span>
+        <span class="skill-tag" data-az="Feature Engineering" data-en="Feature Engineering">Feature Engineering</span>
+        <span class="skill-tag" data-az="Jupyter Notebook & GitHub" data-en="Jupyter Notebook & GitHub">Jupyter Notebook & GitHub</span>
       </div>
     </div>
 
@@ -251,11 +257,11 @@ section{
       <div class="skill-icon">📊</div>
       <div class="skill-name">Power BI</div>
       <div class="skill-tags">
-        <span class="skill-tag" data-az="DAX" data-en="DAX">DAX</span>
-        <span class="skill-tag" data-az="Power Query" data-en="Power Query">Power Query</span>
+        <span class="skill-tag" data-az="DAX Measures" data-en="DAX Measures">DAX Measures</span>
         <span class="skill-tag" data-az="Data Modeling" data-en="Data Modeling">Data Modeling</span>
-        <span class="skill-tag" data-az="Dashboard" data-en="Dashboard">Dashboard</span>
-        <span class="skill-tag" data-az="Slicer &amp; Bookmark" data-en="Slicer &amp; Bookmark">Slicer &amp; Bookmark</span>
+        <span class="skill-tag" data-az="ETL & Transformation (Power Query)" data-en="ETL & Transformation (Power Query)">ETL & Transformation (Power Query)</span>
+        <span class="skill-tag" data-az="Interactive Dashboards" data-en="Interactive Dashboards">Interactive Dashboards</span>
+        <span class="skill-tag" data-az="Slicer & Bookmark" data-en="Slicer & Bookmark">Slicer & Bookmark</span>
         <span class="skill-tag" data-az="Real-time Dashboard" data-en="Real-time Dashboard">Real-time Dashboard</span>
       </div>
     </div>
@@ -265,8 +271,7 @@ section{
       <div class="skill-name">Excel (MOS Expert)</div>
       <div class="skill-tags">
         <span class="skill-tag" data-az="Pivot Table" data-en="Pivot Table">Pivot Table</span>
-        <span class="skill-tag" data-az="VLOOKUP" data-en="VLOOKUP">VLOOKUP</span>
-        <span class="skill-tag" data-az="INDEX-MATCH" data-en="INDEX-MATCH">INDEX-MATCH</span>
+        <span class="skill-tag" data-az="VLOOKUP & INDEX-MATCH" data-en="VLOOKUP & INDEX-MATCH">VLOOKUP & INDEX-MATCH</span>
         <span class="skill-tag" data-az="AVERAGEIFS" data-en="AVERAGEIFS">AVERAGEIFS</span>
         <span class="skill-tag" data-az="Data Validation" data-en="Data Validation">Data Validation</span>
         <span class="skill-tag" data-az="Conditional Formatting" data-en="Conditional Formatting">Conditional Formatting</span>
@@ -278,21 +283,20 @@ section{
       <div class="skill-name" data-az="Statistika & EDA" data-en="Statistics & EDA">Statistika & EDA</div>
       <div class="skill-tags">
         <span class="skill-tag" data-az="Descriptive Statistics" data-en="Descriptive Statistics">Descriptive Statistics</span>
-        <span class="skill-tag" data-az="Correlation Analysis" data-en="Correlation Analysis">Correlation Analysis</span>
-        <span class="skill-tag" data-az="Outlier Detection" data-en="Outlier Detection">Outlier Detection</span>
         <span class="skill-tag" data-az="Hypothesis Testing (t-test)" data-en="Hypothesis Testing (t-test)">Hypothesis Testing (t-test)</span>
-        <span class="skill-tag" data-az="Linear Regression" data-en="Linear Regression">Linear Regression</span>
+        <span class="skill-tag" data-az="Correlation & Regression Analysis" data-en="Correlation & Regression Analysis">Correlation & Regression Analysis</span>
+        <span class="skill-tag" data-az="Outlier Detection" data-en="Outlier Detection">Outlier Detection</span>
       </div>
     </div>
 
     <div class="skill-card">
       <div class="skill-icon">🎨</div>
-      <div class="skill-name" data-az="Vizuallaşdırma" data-en="Data Visualization">Vizuallaşdırma</div>
+      <div class="skill-name" data-az="Vizuallaşdırma & Dashboard" data-en="Visualization & Dashboard Design">Vizuallaşdırma & Dashboard</div>
       <div class="skill-tags">
-        <span class="skill-tag" data-az="Matplotlib" data-en="Matplotlib">Matplotlib</span>
-        <span class="skill-tag" data-az="Seaborn" data-en="Seaborn">Seaborn</span>
-        <span class="skill-tag" data-az="Data Visualization" data-en="Data Visualization">Data Visualization</span>
+        <span class="skill-tag" data-az="Matplotlib & Seaborn" data-en="Matplotlib & Seaborn">Matplotlib & Seaborn</span>
+        <span class="skill-tag" data-az="Trend, Distribution & Comparison Charts" data-en="Trend, Distribution & Comparison Charts">Trend, Distribution & Comparison Charts</span>
         <span class="skill-tag" data-az="KPI Reporting" data-en="KPI Reporting">KPI Reporting</span>
+        <span class="skill-tag" data-az="Dashboard Design" data-en="Dashboard Design">Dashboard Design</span>
       </div>
     </div>
 
@@ -308,17 +312,21 @@ section{
   <div class="projects-grid reveal">
 
     <div class="project-card">
+            <div class="project-media">
+        <img src="images/king-county-factors.jpg" alt="King County: top factors affecting house price (linear regression)" loading="lazy" data-zoom>
+      </div>
       <div class="project-type">Python · EDA · Machine Learning</div>
       <div class="project-name" data-az="King County Ev Qiymət Analizi" data-en="King County House Price Analysis">King County Ev Qiymət Analizi</div>
       <div class="project-desc" data-az="Washington State-də 21,613 ev satışını əhatə edən tam analitika layihəsi. Məlumatların təmizlənməsindən proqnoz modeline qədər 6 mərhələ." data-en="A complete analytics project covering 21,613 house sales in Washington State. 6 stages from data cleaning to forecast model.">
         Washington State-də 21,613 ev satışını əhatə edən tam analitika layihəsi. Məlumatların təmizlənməsindən proqnoz modeline qədər 6 mərhələ.
       </div>
+      <div class="project-result"><strong data-az="Nəticə:" data-en="Result:">Nəticə:</strong> <span data-az="Waterfront evləri təxminən 3 dəfə baha, renovasiya olunmuş evlər orta hesabla ~$230K baha satılıb; model qiymət dəyişkənliyinin təxminən 77%-ni izah edir (log-qiymət, test R²)." data-en="Waterfront homes sell for roughly 3x more and renovated homes for ~$230K more on average; the model explains about 77% of price variation (log-price, test R²).">Waterfront evləri təxminən 3 dəfə baha, renovasiya olunmuş evlər orta hesabla ~$230K baha satılıb; model qiymət dəyişkənliyinin təxminən 77%-ni izah edir (log-qiymət, test R²).</span></div>
       <ul class="project-points">
-        <li>Data Cleaning: boş dəyər, dublikat, tip düzəlişləri</li>
-        <li>Feature Engineering: ev yaşı, renovasiya statusu</li>
-        <li>EDA: 7 sual — korrelyasiya, waterfront, grade, mövsüm</li>
-        <li>8+ qrafik: Heatmap, Scatter, Histogram, Box Plot</li>
-        <li>Xətti Reqressiya (log-qiymət): test R² = 0.77, MAE ≈ $113K; əsas faktorlar: mövqe, grade, yaşayış sahəsi</li>
+        <li data-az="Data Cleaning: boş dəyər, dublikat və tip yoxlaması" data-en="Data Cleaning: checks for missing values, duplicates and data types">Data Cleaning: boş dəyər, dublikat və tip yoxlaması</li>
+        <li data-az="Feature Engineering: ev yaşı, renovasiya statusu" data-en="Feature Engineering: house age, renovation status">Feature Engineering: ev yaşı, renovasiya statusu</li>
+        <li data-az="EDA: 7 sual — korrelyasiya, waterfront, grade, mövsüm" data-en="EDA: 7 questions: correlation, waterfront, grade, seasonality">EDA: 7 sual — korrelyasiya, waterfront, grade, mövsüm</li>
+        <li data-az="8+ qrafik: Heatmap, Scatter, Histogram, Box Plot" data-en="8+ charts: Heatmap, Scatter, Histogram, Box Plot">8+ qrafik: Heatmap, Scatter, Histogram, Box Plot</li>
+        <li data-az="Xətti Reqressiya (log-qiymət): test R² = 0.77, MAE ≈ $113K; əsas faktorlar: mövqe, grade, yaşayış sahəsi" data-en="Linear Regression (log-price): test R² = 0.77, MAE ≈ $113K; key factors: location, grade, living area">Xətti Reqressiya (log-qiymət): test R² = 0.77, MAE ≈ $113K; əsas faktorlar: mövqe, grade, yaşayış sahəsi</li>
       </ul>
       <div class="project-tools">
         <span class="tool-tag">Python</span>
@@ -328,21 +336,25 @@ section{
         <span class="tool-tag">Matplotlib</span>
         <span class="tool-tag">Scikit-learn</span>
       </div>
-      <a href="https://github.com/Aydann14/king-county-house-analysis" class="project-link" target="_blank"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg> GitHub-da bax</a>
+      <a href="https://github.com/Aydann14/king-county-house-analysis" class="project-link" target="_blank"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg> <span data-az="GitHub-da bax" data-en="View on GitHub">GitHub-da bax</span></a>
     </div>
 
     <div class="project-card">
+            <div class="project-media">
+        <img src="images/excel-funnel.jpg" alt="LANDAU admissions funnel table and chart in Excel" loading="lazy" data-zoom>
+      </div>
       <div class="project-type">Excel · Case Study</div>
       <div class="project-name" data-az="LANDAU School Qəbul Prosesi Analizi" data-en="LANDAU School Admissions Analysis">LANDAU School Qəbul Prosesi Analizi</div>
       <div class="project-desc" data-az="Məktəb qəbul prosesini idarə edən dinamik Excel həlli. Namizəd idarəetməsindən müqavilə funnel analizinə qədər. Nəticə: qəbul prosesinin izlənilməsi düsturlar və avtomatik hesabatlarla dinamik hala gətirildi." data-en="Dynamic Excel solution managing school admissions process. From candidate management to contract funnel analysis. Result: formula-driven, dynamic tracking of the admissions pipeline.">
         Məktəb qəbul prosesini idarə edən dinamik Excel həlli. Namizəd idarəetməsindən müqavilə funnel analizinə qədər. Nəticə: qəbul prosesinin izlənilməsi düsturlar və avtomatik hesabatlarla dinamik hala gətirildi.
       </div>
+      <div class="project-result"><strong data-az="Nəticə:" data-en="Result:">Nəticə:</strong> <span data-az="517 müraciət → 483 real namizəd → 349 imtahana qatılan → 134 keçən → 81 müqavilə." data-en="517 applications → 483 unique candidates → 349 took the exam → 134 passed → 81 signed contracts.">517 müraciət → 483 real namizəd → 349 imtahana qatılan → 134 keçən → 81 müqavilə.</span></div>
       <ul class="project-points">
-        <li>Data Validation: 0–100 aralığı, status dropdown, rənglənmə</li>
-        <li>Korpus/sinif/sektor üzrə həftəlik lead hesabatı</li>
-        <li>Telefon nömrəsi: AZ, xarici, səhv nömrə ayrımı</li>
-        <li>TOP-5 namizəd: LARGE, INDEX, MATCH ilə dinamik cədvəl</li>
-        <li>Funnel Chart: namizəddən müqaviləyə vizual axın</li>
+        <li data-az="Data Validation: 0–100 aralığı, status dropdown, rənglənmə" data-en="Data Validation: 0–100 range, status dropdown, color coding">Data Validation: 0–100 aralığı, status dropdown, rənglənmə</li>
+        <li data-az="Korpus/sinif/sektor üzrə həftəlik lead hesabatı" data-en="Weekly lead report by campus, grade and sector">Korpus/sinif/sektor üzrə həftəlik lead hesabatı</li>
+        <li data-az="Telefon nömrəsi: AZ, xarici, səhv nömrə ayrımı" data-en="Phone numbers: separating local, foreign and invalid numbers">Telefon nömrəsi: AZ, xarici, səhv nömrə ayrımı</li>
+        <li data-az="TOP-5 namizəd: LARGE, INDEX, MATCH ilə dinamik cədvəl" data-en="TOP-5 candidates: dynamic table using LARGE, INDEX, MATCH">TOP-5 namizəd: LARGE, INDEX, MATCH ilə dinamik cədvəl</li>
+        <li data-az="Funnel Chart: namizəddən müqaviləyə vizual axın" data-en="Funnel Chart: visual flow from candidate to contract">Funnel Chart: namizəddən müqaviləyə vizual axın</li>
       </ul>
       <div class="project-tools">
         <span class="tool-tag">Excel</span>
@@ -351,20 +363,25 @@ section{
         <span class="tool-tag">VLOOKUP</span>
         <span class="tool-tag">LARGE / INDEX</span>
       </div>
-      <a href="https://github.com/Aydann14/landau-school-excel-analysis" class="project-link" target="_blank"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg> GitHub-da bax</a>
+      <a href="https://github.com/Aydann14/landau-school-excel-analysis" class="project-link" target="_blank"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg> <span data-az="GitHub-da bax" data-en="View on GitHub">GitHub-da bax</span></a>
     </div>
 
     <div class="project-card">
+            <div class="project-media two">
+        <img src="images/powerbi-operations.jpg" alt="Power BI dashboard: operations indicators view" loading="lazy" data-zoom>
+        <img src="images/powerbi-cost-efficiency.jpg" alt="Power BI dashboard: cost efficiency view" loading="lazy" data-zoom>
+      </div>
       <div class="project-type">Power BI · DAX · Dashboard</div>
       <div class="project-name" data-az="Proses İdarəetmə Power BI Dashboard" data-en="Process Management Power BI Dashboard">Proses İdarəetmə Power BI Dashboard</div>
       <div class="project-desc" data-az="Action button və bookmark naviqasiyası ilə interaktiv dashboard. Semantik data modeli üzərində qurulub. Nəticə: 4 əsas KPI (proseslərin sayı, ümumi xərc, ümumi həcm, orta proses xərci) üzrə izləmə imkanı yaradıldı." data-en="Interactive dashboard with action button and bookmark navigation. Built on semantic data model. Result: tracking enabled for 4 key KPIs (process count, total cost, total volume, average cost per process).">
         Action button və bookmark naviqasiyası ilə interaktiv dashboard. Semantik data modeli üzərində qurulub. Nəticə: 4 əsas KPI (proseslərin sayı, ümumi xərc, ümumi həcm, orta proses xərci) üzrə izləmə imkanı yaradıldı.
       </div>
+      <div class="project-result"><strong data-az="Nəticə:" data-en="Result:">Nəticə:</strong> <span data-az="Neft emalı ən yüksək səmərəliliyə (95%), Qaz emalı isə ən aşağı orta xərcə (44,667 AZN) malikdir." data-en="Oil refining shows the highest efficiency (95%), while gas processing has the lowest average cost (44,667 AZN).">Neft emalı ən yüksək səmərəliliyə (95%), Qaz emalı isə ən aşağı orta xərcə (44,667 AZN) malikdir.</span></div>
       <ul class="project-points">
-        <li>Action button və bookmark-larla rahat görünüş naviqasiyası</li>
-        <li>Scatter chart ilə iki ölçülü müqayisə</li>
-        <li>Semantik data modeli, DAX ölçüləri</li>
-        <li>KPI kartlar, interaktiv slicer, filtrələr</li>
+        <li data-az="Action button və bookmark-larla rahat görünüş naviqasiyası" data-en="Easy view navigation with action buttons and bookmarks">Action button və bookmark-larla rahat görünüş naviqasiyası</li>
+        <li data-az="Scatter chart ilə iki ölçülü müqayisə" data-en="Two-dimensional comparison with scatter charts">Scatter chart ilə iki ölçülü müqayisə</li>
+        <li data-az="Semantik data modeli, DAX ölçüləri" data-en="Semantic data model, DAX measures">Semantik data modeli, DAX ölçüləri</li>
+        <li data-az="KPI kartlar, interaktiv slicer, filtrələr" data-en="KPI cards, interactive slicers, filters">KPI kartlar, interaktiv slicer, filtrələr</li>
       </ul>
       <div class="project-tools">
         <span class="tool-tag">Power BI</span>
@@ -372,7 +389,7 @@ section{
         <span class="tool-tag">Power Query</span>
         <span class="tool-tag">Semantic Model</span>
       </div>
-      <a href="https://github.com/Aydann14/powerbi-process-analytics" class="project-link" target="_blank"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg> GitHub-da bax</a>
+      <a href="https://github.com/Aydann14/powerbi-process-analytics" class="project-link" target="_blank"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg> <span data-az="GitHub-da bax" data-en="View on GitHub">GitHub-da bax</span></a>
     </div>
 
   </div>
@@ -412,7 +429,7 @@ section{
       <div style="display:flex;align-items:center;gap:.8rem;">
         <div style="font-size:1.6rem;">📊</div>
         <div>
-          <div class="skill-name" style="margin-bottom:.1rem;">Data Analitika</div>
+          <div class="skill-name" style="margin-bottom:.1rem;" data-az="Data Analitika" data-en="Data Analytics">Data Analitika</div>
           <div style="font-size:.75rem;color:var(--muted);font-weight:500;">Apex Business School</div>
         </div>
       </div>
@@ -439,8 +456,8 @@ section{
   </div>
   <div class="reveal">
     <div class="about-box about-text">
-      <p data-az="Excel, SQL, Python və Power BI ilə real datasetlər üzərində dashboardlar, analitik hesabatlar və proqnoz modelləri hazırlamışam. Riyaziyyat və Kompüter Elmləri üzrə təhsilim analitik düşüncə və məlumat əsaslı yanaşma bacarıqlarımı gücləndirib. Məlumatlardan dəyərli nəticələr əldə etmək və onları effektiv vizuallarla təqdim etmək əsas maraq sahəmdir. Elmi institutlarda 4 ildən artıq məlumat bazaları və tədqiqat verilənləri ilə işləmişəm." data-en="I have built dashboards, analytical reports and forecasting models on real datasets using Excel, SQL, Python and Power BI. My background in Mathematics and Computer Science has strengthened my analytical thinking and data-driven approach. Extracting valuable insights from data and presenting them through effective visuals is what drives me most. I also have over 4 years of experience working with databases and research data at scientific institutes.">
-        Excel, SQL, Python və Power BI ilə real datasetlər üzərində dashboardlar, analitik hesabatlar və proqnoz modelləri hazırlamışam. Riyaziyyat və Kompüter Elmləri üzrə təhsilim analitik düşüncə və məlumat əsaslı yanaşma bacarıqlarımı gücləndirib. Məlumatlardan dəyərli nəticələr əldə etmək və onları effektiv vizuallarla təqdim etmək əsas maraq sahəmdir. Elmi institutlarda 4 ildən artıq məlumat bazaları və tədqiqat verilənləri ilə işləmişəm.
+      <p data-az="Excel, SQL, Python və Power BI ilə real datasetlər üzərində dashboardlar, analitik hesabatlar və proqnoz modelləri hazırlamışam. Əsas məqsədim mürəkkəb data içərisindən doğru nəticələr çıxarmaq və düzgün qərarların verilməsinə dəstək olmaqdır. Riyaziyyat və Kompüter Elmləri üzrə təhsilim analitik düşüncəmi gücləndirib. Elmi institutlarda 4 ildən artıq məlumat bazaları və tədqiqat verilənləri ilə işləmişəm." data-en="I have built dashboards, analytical reports and forecasting models on real datasets using Excel, SQL, Python and Power BI. My main goal is to draw accurate conclusions from complex data and support sound decisions. My background in Mathematics and Computer Science has strengthened my analytical thinking. I also have over 4 years of experience working with databases and research data at scientific institutes.">
+        Excel, SQL, Python və Power BI ilə real datasetlər üzərində dashboardlar, analitik hesabatlar və proqnoz modelləri hazırlamışam. Əsas məqsədim mürəkkəb data içərisindən doğru nəticələr çıxarmaq və düzgün qərarların verilməsinə dəstək olmaqdır. Riyaziyyat və Kompüter Elmləri üzrə təhsilim analitik düşüncəmi gücləndirib. Elmi institutlarda 4 ildən artıq məlumat bazaları və tədqiqat verilənləri ilə işləmişəm.
       </p>
     </div>
   </div>
@@ -455,8 +472,8 @@ section{
   <div class="contact-grid reveal">
     <div class="contact-text">
       <h3 data-az="Birlikdə işləyək" data-en="Let's work together">Birlikdə işləyək</h3>
-      <p data-az="İş imkanları, freelance layihələr və ya data haqqında söhbət üçün mənə yazın." data-en="Write to me for job opportunities, freelance projects, or a conversation about data.">
-        İş imkanları, freelance layihələr və ya data haqqında söhbət üçün mənə yazın.
+      <p data-az="İş imkanları, freelance layihələr və ya data müzakirələri üçün hər zaman əməkdaşlığa açığam." data-en="I am always open to job opportunities, freelance projects, or data discussions.">
+        İş imkanları, freelance layihələr və ya data müzakirələri üçün hər zaman əməkdaşlığa açığam.
       </p>
     </div>
     <div class="contact-links">
@@ -506,6 +523,7 @@ section{
 
 <script>
   function setLang(lang) {
+    document.documentElement.lang = lang;
     document.querySelectorAll('[data-az],[data-en]').forEach(el => {
       const t = el.getAttribute('data-' + lang);
       if (t) el.textContent = t;
@@ -517,6 +535,17 @@ section{
     entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); });
   }, {threshold:0.1});
   document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+</script>
+<div id="lb" role="dialog" aria-label="Image preview"><img alt=""></div>
+<script>
+(function(){
+  var lb=document.getElementById('lb'), im=lb.querySelector('img');
+  document.querySelectorAll('img[data-zoom]').forEach(function(el){
+    el.addEventListener('click',function(){ im.src=el.src; im.alt=el.alt; lb.classList.add('open'); });
+  });
+  lb.addEventListener('click',function(){ lb.classList.remove('open'); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') lb.classList.remove('open'); });
+})();
 </script>
 </body>
 </html>
